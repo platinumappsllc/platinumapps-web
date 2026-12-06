@@ -9,6 +9,9 @@ stylesheet: no build step, no scripts, nothing to install. Open `index.html` to 
   rebuilt from the old Weebly site. **Hidden for now:** nothing links to them and each carries
   `<meta name="robots" content="noindex">`. To launch them, take that line out of each page and point
   the home page's MFL Platinum card and the `MFL Platinum` nav links at `mflplatinum/index.html`.
+  The app still opens the Weebly pages (`SupportUrl`, `PrivacyPolicy`, `MFLNotAuthorizedHelpPage` and
+  `MFLFAQPage` in its `AppConstants.cs`), so repoint those before the Weebly site goes; the old
+  `notauthorized.html` is now `faq.html#notauthorized`.
   mflplatinum.com itself is a separate Azure site that the app depends on (`config/config.json`,
   `/viewleague`, `app-ads.txt`, the chat API), so do not point that domain here without moving those.
 - `app-ads.txt`: the ad sellers authorised for the apps. It must be served at the root of the

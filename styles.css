@@ -46,12 +46,10 @@ a { color: var(--link); }
   background: radial-gradient(120% 140% at 50% 0%, var(--felt) 0%, var(--felt-deep) 100%);
   color: #fff;
 }
-.felt .hero { padding: 56px 0 52px; display: flex; gap: 26px; align-items: center; }
-.felt .hero p { color: rgba(255, 255, 255, 0.8); }
-.felt .hero h1 { font-family: Georgia, "Times New Roman", serif; }
 .night { background: radial-gradient(120% 140% at 50% 0%, #2c3038 0%, #121317 100%); color: #fff; }
-.night .hero { padding: 56px 0 52px; display: flex; gap: 26px; align-items: center; }
-.night .hero p { color: rgba(255, 255, 255, 0.8); }
+.felt .hero, .night .hero { padding: 56px 0 52px; display: flex; gap: 26px; align-items: center; }
+.felt .hero p, .night .hero p { color: rgba(255, 255, 255, 0.8); }
+.felt .hero h1 { font-family: Georgia, "Times New Roman", serif; }
 .stores { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 .stores a { padding: 9px 18px; border-radius: 999px; background: #fff; color: #121317; font-size: 15px;
   font-weight: 600; text-decoration: none; }
@@ -77,6 +75,7 @@ main.text { padding-top: 40px; padding-bottom: 64px; }
 main.text h1 { font-size: 32px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
 main.text h2 { font-size: 22px; margin: 38px 0 8px; }
 main.text h3 { font-size: 18px; margin: 26px 0 6px; }
+main.text h4 { font-size: 16px; margin: 20px 0 4px; }
 main.text li { margin: 6px 0; }
 .dated { color: var(--soft); font-size: 15px; margin: 0 0 26px; }
 .points { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); padding: 0; margin: 26px 0 0; list-style: none; }
