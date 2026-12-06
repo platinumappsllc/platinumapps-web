@@ -5,6 +5,12 @@ stylesheet: no build step, no scripts, nothing to install. Open `index.html` to 
 
 - `index.html`: the company's home page, one card for each app.
 - `cribbage/`: Cribbage Platinum's page, its privacy policy and its support page.
+- `mflplatinum/`: MFL Platinum's pages (home, questions, support, beta program, privacy policy),
+  rebuilt from the old Weebly site. **Hidden for now:** nothing links to them and each carries
+  `<meta name="robots" content="noindex">`. To launch them, take that line out of each page and point
+  the home page's MFL Platinum card and the `MFL Platinum` nav links at `mflplatinum/index.html`.
+  mflplatinum.com itself is a separate Azure site that the app depends on (`config/config.json`,
+  `/viewleague`, `app-ads.txt`, the chat API), so do not point that domain here without moving those.
 - `app-ads.txt`: the ad sellers authorised for the apps. It must be served at the root of the
   domain that the App Store listing names as the developer's website. It started as a copy of
   mflplatinum.com's, which covers the same AppLovin account.
