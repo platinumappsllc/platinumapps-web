@@ -15,4 +15,5 @@ domain is set in the repository's Pages settings.
 
 - `cribbage/privacy.html` is the app's privacy policy, effective 2026-11-25. It has to stay true
   of the app: when the app changes what it collects, change this page first and its date with it.
-- "Cribbage Platinum" is a working name and the App Store link is missing.
+- Cribbage Platinum's App Store link (`https://apps.apple.com/us/app/cribbage-platinum/id6835092594`)
+  is on `index.html` and `cribbage/index.html`: change both together.
