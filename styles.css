@@ -49,6 +49,10 @@ a { color: var(--link); }
 .felt .hero { padding: 56px 0 52px; display: flex; gap: 26px; align-items: center; }
 .felt .hero p { color: rgba(255, 255, 255, 0.8); }
 .felt .hero h1 { font-family: Georgia, "Times New Roman", serif; }
+.store { display: inline-block; margin-top: 18px; padding: 10px 20px; border-radius: 12px;
+  background: #000; color: #fff; font-weight: 600; text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.35); }
+.store:hover { background: #1c1c1c; }
 .note { display: inline-block; margin-top: 18px; padding: 6px 14px; border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.3); font-size: 14px; color: var(--gold); }
 
