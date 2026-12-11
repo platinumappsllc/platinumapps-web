@@ -1,4 +1,4 @@
-OwnerDomain=mflplatinum.com
+OwnerDomain=platinumappsllc.com
 
 ##AppLovin##
 applovin.com,76c3704bdf60244a89e00468f82d2607,DIRECT
